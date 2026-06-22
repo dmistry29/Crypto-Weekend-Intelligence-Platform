@@ -19,3 +19,6 @@ This project runs entirely locally and requires no cloud infrastructure or datab
 2. Install the requirements:
    ```bash
    pip install -r requirements.txt
+3. Run the project
+   ```bash
+   python main.py
